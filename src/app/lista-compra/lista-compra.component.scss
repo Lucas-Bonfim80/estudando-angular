@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+border-radius: 12px;
+box-shadow: 0 8px 16px black;
+padding: 20px 30px;
+width: 90%;
+max-width: 600px;
+}
+
+h1{
+    font-size: 24px;
+    margin-bottom: 20px;
+
+
+}
+
+.add-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input{
+    flex: 1;
+    padding: 10px;
+    border: 2px solid rgb(0, 162, 255);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input:focus{
+    outline: none;
+    border-color: rgb(0, 119, 255);
+}
+
+button[type="submit"]{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color:  rgb(0, 162, 255);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: backgroud 0,3s;
+}
+
+button[type="button"]{
+        padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color:  rgb(255, 71, 71);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: backgroud 0,3s;
+}
+
+button:hover{
+background-color: rgb(0, 119, 255);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+thead{
+    background-color: rgb(0, 162, 255);
+    color: white;
+}
+
+th, td{
+    padding: 12px;
+    text-align: center;
+    border: 1px solid rgb(214, 214, 214);
+}
+
+input[type="checkbox"]{
+    transform: scale(1.5);
+    cursor: pointer;
+}
+
+.item-comprado{
+    text-decoration: line-through;
+}
+
